@@ -23,3 +23,5 @@
 * Rails now automatically handles naming if naming according to conventions:
     * https://apidock.com/rails/ActiveRecord/ConnectionAdapters/SchemaStatements/add_foreign_key
     * https://stackoverflow.com/questions/22815009/add-a-reference-column-migration-in-rails-4
+
+* Have clear instructions how to create a database from scratch, and install RoR, and add the data
