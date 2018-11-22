@@ -11,3 +11,4 @@
 # Done
 * Created build guide
 * Duplicate score HTML in thread pages
+* Add unique constraints
