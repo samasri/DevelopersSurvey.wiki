@@ -5,6 +5,9 @@
 * Fix color of Next Thread button
 * Make dummy sentence of id = -1
 * Change db password before real deployment (open issue)
+* Optional load balancing:
+    * Select the 3 sentences who has the highest number of responses that are less than 10. 
+    * Make 10 a configurable number
 
 
 # Done
