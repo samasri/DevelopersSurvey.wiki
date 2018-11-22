@@ -1,5 +1,4 @@
 * Save information to database
-* Make sure unique applies in all cases
 * Handle case when user tries to answer a question twice
 * Grey out answered questions (add answeredQuestionIDs to session hash)
 * Make sure to answer all sentences before clicking `next` button
