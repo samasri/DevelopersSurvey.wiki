@@ -1,4 +1,3 @@
-* Add instructions page between bg and threads
 * Add exit questions page (other than the thank you page)
 * On thank you (exit) page, generate a unique identifier (user_id)
 
@@ -11,3 +10,4 @@
 * Make sure user answers all sentences before clicking `next` button
 * When clicking on a sentence, instead of a pop up form, add form to the right
 * Add mandatory field in questions in db and render it accordingly
+* Add instructions page between bg and threads
