@@ -1,5 +1,3 @@
-* Save information to database
-* Handle case when user tries to answer a question twice
 * Grey out answered questions (add answeredQuestionIDs to session hash)
 * Make sure to answer all sentences before clicking `next` button
 * When clicking on a sentence, instead of a pop up form, add form to the right
@@ -12,3 +10,4 @@
 * Created build guide
 * Duplicate score HTML in thread pages
 * Add unique constraints on db
+* Save information to database
