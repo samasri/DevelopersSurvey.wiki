@@ -1,4 +1,3 @@
-* Make sure to answer all sentences before clicking `next` button
 * When clicking on a sentence, instead of a pop up form, add form to the right
 * Add mandatory field in questions in db and render it accordingly
 * Add instructions page between bg and threads
@@ -11,3 +10,4 @@
 * Add unique constraints on db
 * Save information to database
 * Grey out answered questions
+* Make sure user answers all sentences before clicking `next` button
