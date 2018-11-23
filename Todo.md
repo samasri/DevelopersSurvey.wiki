@@ -1,5 +1,4 @@
 * Put the right questions in the db (from google docs)
-* Change db password before real deployment (open issue)
 * Optional load balancing:
     * Select the 3 sentences who has the highest number of responses that are less than 10. 
     * Make 10 a configurable number
