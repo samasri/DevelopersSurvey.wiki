@@ -19,3 +19,4 @@
 * Add thank you page
 * On thank you page, generate a unique identifier (user_id)
 * Make dummy sentence of id = -1
+* Open issue to change db password before deployment
