@@ -63,3 +63,35 @@ server {
 6. Copy that file to the enabled sites on the Passenger server by running the following command: `sudo ln -s /etc/nginx/sites-available/testapp /etc/nginx/sites-enabled/testapp`
 7. Restart Nginx: `sudo nginx -s reload`
 8. That's it! visit `localhost` on a web browser, a welcome page from Nginx should appear.
+
+# Setting up database
+1. The migration files are included in the project (in _db/migrate/_). Run `rake db:migrate:reset RAILS_ENV=development` on the terminal, from inside the app's directory, to create the MySQL database.
+2. The database is initially populated with the following information:
+```mysql
+Question.create(question_text: 'Is developing software part of your job?', qtype: 'bg', mandatory: true)
+Question.create(question_text: 'What is your job title?', qtype: 'bg', mandatory: false)
+Question.create(question_text: 'For how many years have you been developing software?', qtype: 'bg', mandatory: true)
+Question.create(question_text: 'What is your area of software development?', qtype: 'bg', mandatory: false)
+Question.create(question_text: 'Have you used StackOverflow to search for information before?', qtype: 'bg', mandatory: true)
+Question.create(question_text: "Have you contributed to StackOverflow before ? (questions, answers, comments, discussion etc.)", qtype: 'bg', mandatory: true)
+
+Question.create(question_text: "Which of the following statements best describes this highlighted sentence? || The sentence is meaningful and provides important/useful information needed to correctly accomplish the task in question || The sentence is meaningful, but does not provide any important/useful information to correctly accomplish the task in question || The sentence does not make sense to me.", qtype: 'sg', mandatory: true)
+Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “When reading this thread, I would like to be able to quickly locate this sentence” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: false)
+Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “Highlighting this sentence helps me navigate to relevant solutions and disregard irrelevant solutions” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: true)
+Question.create(question_text: "(At the end of the thread) Was there anything particularly difficult in navigating this thread?", qtype: 'sg', mandatory: true)
+
+Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: true)
+Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were NOT useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: false)
+Question.create(question_text: "Assuming StackOverflow could highlight certain information for you in a given thread, what kind of information would you like to see?", qtype: 'eg', mandatory: true)
+Question.create(question_text: "Are there any other comments you would like to tell us?", qtype: 'eg', mandatory: true)
+
+Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
+Sentence.create(thread_id: '24661302', answer_id: 'answer-24661419', sentence_text: 'create and API which can handle Create, retrieve, update and delete', technique: 't1')
+Sentence.create(thread_id: '24661302', answer_id: 'answer-42704769', sentence_text: 'You need to request this URL', technique: 't1')
+Sentence.create(thread_id: '724380', answer_id: 'answer-724440', sentence_text: 'often an application will incorporate classes', technique: 't1')
+Sentence.create(thread_id: '724380', answer_id: 'answer-724381', sentence_text: 'the bit you use when you want to make use of the framework', technique: 't1')
+Sentence.create(thread_id: '724380', answer_id: 'answer-724451', sentence_text: 'more than just libraries and their APIs', technique: 't1')
+Sentence.create(thread_id: '7440379', answer_id: 'answer-7440712', sentence_text: 'should include Wikipedia', technique: 't1')
+Sentence.create(thread_id: '7440379', answer_id: 'answer-7440416', sentence_text: 'which you access someone elses code', technique: 't1')
+Sentence.create(thread_id: '7440379', answer_id: 'answer-30160490', sentence_text: 'In addition to all the answers', technique: 't1')
+```
