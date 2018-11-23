@@ -1,9 +1,4 @@
-* Add exit questions page (other than the thank you page)
-* On thank you (exit) page, generate a unique identifier (user_id)
 * Put the right questions in the db (from google docs)
-* Change "New Response" to "Thinking of the sentence you just clicked on, please answer the following questions"
-* Fix color of Next Thread button
-* Make dummy sentence of id = -1
 * Change db password before real deployment (open issue)
 * Optional load balancing:
     * Select the 3 sentences who has the highest number of responses that are less than 10. 
@@ -20,3 +15,8 @@
 * When clicking on a sentence, instead of a pop up form, add form to the right
 * Add mandatory field in questions in db and render it accordingly
 * Add instructions page between bg and threads
+* Fix color of Next Thread button
+* Change "New Response" to "Thinking of the sentence you just clicked on, please answer the following questions"
+* Add thank you page
+* On thank you page, generate a unique identifier (user_id)
+* Make dummy sentence of id = -1
