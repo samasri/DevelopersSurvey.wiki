@@ -1,4 +1,3 @@
-* Put the right questions in the db (from google docs)
 * Optional load balancing:
     * Select the 3 sentences who has the highest number of responses that are less than 10. 
     * Make 10 a configurable number
@@ -20,3 +19,4 @@
 * On thank you page, generate a unique identifier (user_id)
 * Make dummy sentence of id = -1
 * Open issue to change db password before deployment
+* Put the right questions in the db (from google docs)
