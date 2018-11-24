@@ -64,7 +64,7 @@ server {
 7. Restart Nginx: `sudo nginx -s reload`
 8. That's it! visit `localhost` on a web browser, a welcome page from Nginx should appear.
 
-# Setting up database
+# Setting up the database
 1. The migration files are included in the project (in _db/migrate/_). Run `rake db:migrate:reset RAILS_ENV=development` on the terminal, from inside the app's directory, to create the MySQL database.
 2. The database is initially populated with the following information:
 ```mysql
