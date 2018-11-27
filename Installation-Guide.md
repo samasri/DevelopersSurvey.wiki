@@ -88,10 +88,44 @@ Question.create(question_text: "Are there any other comments you would like to t
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661419', sentence_text: 'create and API which can handle Create, retrieve, update and delete', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-42704769', sentence_text: 'You need to request this URL', technique: 't1')
+
 Sentence.create(thread_id: '724380', answer_id: 'answer-724440', sentence_text: 'often an application will incorporate classes', technique: 't1')
 Sentence.create(thread_id: '724380', answer_id: 'answer-724381', sentence_text: 'the bit you use when you want to make use of the framework', technique: 't1')
 Sentence.create(thread_id: '724380', answer_id: 'answer-724451', sentence_text: 'more than just libraries and their APIs', technique: 't1')
+
 Sentence.create(thread_id: '7440379', answer_id: 'answer-7440712', sentence_text: 'should include Wikipedia', technique: 't1')
 Sentence.create(thread_id: '7440379', answer_id: 'answer-7440416', sentence_text: 'which you access someone elses code', technique: 't1')
 Sentence.create(thread_id: '7440379', answer_id: 'answer-30160490', sentence_text: 'In addition to all the answers', technique: 't1')
+
+Sentence.create(thread_id: '3784389', answer_id: 'answer-3784697', sentence_text: 'This is the set of public types/variables/functions that you expose from your application/library.', technique: 't1')
+Sentence.create(thread_id: '3784389', answer_id: 'answer-3784724', sentence_text: "An API change is essentially where code that would have compiled with the previous version won't work anymore.", technique: 't1')
+Sentence.create(thread_id: '3784389', answer_id: 'answer-24661342', sentence_text: 'this is my layman explanations:', technique: 't1')
+
+Sentence.create(thread_id: '52530929', answer_id: 'answer-52553509', sentence_text: 'The problem was in my code at this line', technique: 't1')
+Sentence.create(thread_id: '52530929', answer_id: 'answer-52531185', sentence_text: 'Select your project on the Top Left corner and then click on the "ENABLE API AND SERVICES"', technique: 't1')
+Sentence.create(thread_id: '52530929', answer_id: 'answer-24661342', sentence_text: 'If you think you have enabled all, Then you may missed changing', technique: 't1')
+
+Sentence.create(thread_id: '627594', answer_id: 'answer-627606', sentence_text: 'You can also use the', technique: 't1')
+Sentence.create(thread_id: '627594', answer_id: 'answer-4435969', sentence_text: 'It provides means to query data using given', technique: 't1')
+Sentence.create(thread_id: '627594', answer_id: 'answer-6746418', sentence_text: 'Here are 2 from infochimps.com:', technique: 't1')
+
+Sentence.create(thread_id: '35671494', answer_id: 'answer-39995598', sentence_text: 'I found a simple solution', technique: 't1')
+Sentence.create(thread_id: '35671494', answer_id: 'answer-37735823', sentence_text: 'I found that when the page loads with that error', technique: 't1')
+Sentence.create(thread_id: '35671494', answer_id: 'answer-35671686', sentence_text: 'I found the right instructions!', technique: 't1')
+
+Sentence.create(thread_id: '808421', answer_id: 'answer-808467', sentence_text: 'An API (Application Programming Interface) is the means by which third parties can write code that interfaces with other code', technique: 't1')
+Sentence.create(thread_id: '808421', answer_id: 'answer-808434', sentence_text: 'You could very well have an API and the main method of interacting with that API is via a webservice.', technique: 't1')
+Sentence.create(thread_id: '808421', answer_id: 'answer-808537', sentence_text: 'For example, Doubleclick have a published Java API which allows users to interrogate the database tables to get information about their online advertising campaign.', technique: 't1')
+
+Sentence.create(thread_id: '36731919', answer_id: 'answer-37434219', sentence_text: 'I had the same problem.', technique: 't1')
+Sentence.create(thread_id: '36731919', answer_id: 'answer-39095848', sentence_text: 'using AppCompat Support Library', technique: 't1')
+Sentence.create(thread_id: '36731919', answer_id: 'answer-50599816', sentence_text: 'I made following helper method to set a drawable with tint and it works at least from API level 16 up to x.', technique: 't1')
+
+Sentence.create(thread_id: '34750808', answer_id: 'answer-34750928', sentence_text: 'The answer below is obsolete as when the answer was provided the REST API was not documented', technique: 't1')
+Sentence.create(thread_id: '34750808', answer_id: 'answer-34751003', sentence_text: 'Azure resources are managed by ARM API', technique: 't1')
+Sentence.create(thread_id: '34750808', answer_id: 'answer-34751572', sentence_text: "You'll notice that as you navigate around, you'll notice that the right-hand pane displays the URL of the resource and you can even", technique: 't1')
+
+Sentence.create(thread_id: '15796304', answer_id: 'answer-15796353', sentence_text: 'Please use <code>since</code> parameter in your GET request.', technique: 't1')
+Sentence.create(thread_id: '15796304', answer_id: 'answer-15796364', sentence_text: 'If you check the response headers for that request Github provides pagination links', technique: 't1')
+Sentence.create(thread_id: '15796304', answer_id: 'answer-15816836', sentence_text: 'Both of the existing answers are 100% correct, but I would advise you to use a wrapper for whatever language you happen to be doing this in.', technique: 't1')
 ```
