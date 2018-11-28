@@ -99,11 +99,10 @@ Sentence.create(thread_id: '7440379', answer_id: 'answer-30160490', sentence_tex
 
 Sentence.create(thread_id: '3784389', answer_id: 'answer-3784697', sentence_text: 'This is the set of public types/variables/functions that you expose from your application/library.', technique: 't1')
 Sentence.create(thread_id: '3784389', answer_id: 'answer-3784724', sentence_text: "An API change is essentially where code that would have compiled with the previous version won't work anymore.", technique: 't1')
-Sentence.create(thread_id: '3784389', answer_id: 'answer-24661342', sentence_text: 'this is my layman explanations:', technique: 't1')
+Sentence.create(thread_id: '3784389', answer_id: 'answer-3784429', sentence_text: 'this is my layman explanations:', technique: 't1')
 
 Sentence.create(thread_id: '52530929', answer_id: 'answer-52553509', sentence_text: 'The problem was in my code at this line', technique: 't1')
 Sentence.create(thread_id: '52530929', answer_id: 'answer-52531185', sentence_text: 'Select your project on the Top Left corner and then click on the "ENABLE API AND SERVICES"', technique: 't1')
-Sentence.create(thread_id: '52530929', answer_id: 'answer-24661342', sentence_text: 'If you think you have enabled all, Then you may missed changing', technique: 't1')
 
 Sentence.create(thread_id: '627594', answer_id: 'answer-627606', sentence_text: 'You can also use the', technique: 't1')
 Sentence.create(thread_id: '627594', answer_id: 'answer-4435969', sentence_text: 'It provides means to query data using given', technique: 't1')
