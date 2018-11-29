@@ -1,7 +1,3 @@
-* Optional load balancing:
-    * Select the 3 sentences who has the highest number of responses that are less than 10. 
-    * Make 10 a configurable number
-* Make page to test the load balancing feature
 * Question at the end of the thread
 
 
@@ -22,3 +18,7 @@
 * Make dummy sentence of id = -1
 * Open issue to change db password before deployment
 * Put the right questions in the db (from google docs)
+* Optional load balancing:
+    * Select the 3 sentences who has the highest number of responses that are less than 10. 
+    * Make 10 a configurable number
+* Make page to test the load balancing feature
