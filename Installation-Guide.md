@@ -86,6 +86,8 @@ Question.create(question_text: "Assuming StackOverflow could highlight certain i
 Question.create(question_text: "Are there any other comments you would like to tell us?", qtype: 'eg', mandatory: true)
 
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
+
+Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661419', sentence_text: 'create and API which can handle Create, retrieve, update and delete', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-42704769', sentence_text: 'You need to request this URL', technique: 't1')
 
