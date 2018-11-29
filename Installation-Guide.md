@@ -85,7 +85,7 @@ Question.create(question_text: "Thinking of the highlighted sentences you observ
 Question.create(question_text: "Assuming StackOverflow could highlight certain information for you in a given thread, what kind of information would you like to see?", qtype: 'eg', mandatory: true)
 Question.create(question_text: "Are there any other comments you would like to tell us?", qtype: 'eg', mandatory: true)
 
-Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
+Sentence.create(id: '-1', thread_id: '-1', answer_id: '-1', sentence_text: '-1', technique: '-1')
 
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_text: 'use any part of it', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661419', sentence_text: 'create and API which can handle Create, retrieve, update and delete', technique: 't1')
