@@ -1,3 +1,5 @@
+* Do not allow load balancer to select dummy thead (id > 0)
+* Insert dummy thread randomly in the code
 * Question at the end of the thread
 
 
