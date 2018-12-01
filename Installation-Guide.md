@@ -1,10 +1,11 @@
-# Software versions
+# Software Used
 This project uses the following software:
 * Nginx 1.14.0
 * Phusion Passenger 5.3.5
 * Mysql  14.14 Distribution 5.7.24
 * Ruby 2.5.3
 * Rails 5.2.1
+
 # Install Passenger + Nginx ([source](https://www.phusionpassenger.com/library/install/nginx/install/oss/xenial/))
 1. Run the following commands:
 ```bash
@@ -30,7 +31,7 @@ sudo /usr/sbin/passenger-memory-stats # Should show no errors for the Nginx proc
 ```bash
 mkdir ~/ruby
 cd ~/ruby
-wget http://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz # This projects uses Ruby 2.5.3
+wget http://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz # This project uses Ruby 2.5.3
 tar -xzf ruby-2.5.3.tar.gz
 cd ruby-2.5.3
 ```
@@ -69,11 +70,17 @@ server {
 ```
 6. Copy that file to the enabled sites on the Passenger server by running the following command: `sudo ln -s /etc/nginx/sites-available/testapp /etc/nginx/sites-enabled/testapp`
 7. Restart Nginx: `sudo nginx -s reload`
-8. That's it! visit `localhost` on a web browser, a welcome page from Nginx should appear.
+8. Visiting `localhost` on a web browser should show the Nginx welcome page
 
 # Setting up the database
-1. The migration files are included in the project (in _db/migrate/_). Run `rake db:migrate:reset RAILS_ENV=development` on the terminal, from inside the app's directory, to create the MySQL database.
-2. The database is initially populated with the following information:
+1. In MySQL, if the database with the name `db` was not created, run: `create database db;`
+2. The migration files are included in the project (in _db/migrate/_). In the project's main directory, run `bin/rails db:migrate RAILS_ENV=development` to create the tables
+3. You can populate the tables in 2 ways:
+    * By executing SQL queries in the MySQL terminal
+    * By running Ruby commands in the project that generate MySQL queries and execute them. To do that, execute `rails c` command in a terminal from the project's main directory, then run any Ruby commands that would affect the database.
+
+# Populate the database with dummy data
+This section demonstrates how to populate the database, via Ruby commands, with dummy data to demonstrate the project's functionality. Run `rails c` in a terminal, from the project's main directory and execute the following:
 ```mysql
 Question.create(question_text: 'Is developing software part of your job?', qtype: 'bg', mandatory: true)
 Question.create(question_text: 'What is your job title?', qtype: 'bg', mandatory: false)
