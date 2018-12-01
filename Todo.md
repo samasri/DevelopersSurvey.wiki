@@ -4,7 +4,6 @@
 * Add SQL query in doc
 * Add MAX_THREAD loc in doc
 * Made feedback textboxes bigger
-* Add `rails c` command in installation doc
 
 
 # Done
@@ -28,3 +27,4 @@
     * Select the 3 sentences who has the highest number of responses that are less than 10. 
     * Make 10 a configurable number
 * Make page to test the load balancing feature
+* Add `rails c` command in installation doc
