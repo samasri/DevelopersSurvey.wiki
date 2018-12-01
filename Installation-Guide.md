@@ -1,3 +1,10 @@
+# Software versions
+This project uses the following software:
+* Nginx 1.14.0
+* Phusion Passenger 5.3.5
+* Mysql  14.14 Distribution 5.7.24
+* Ruby 2.5.3
+* Rails 5.2.1
 # Install Passenger + Nginx ([source](https://www.phusionpassenger.com/library/install/nginx/install/oss/xenial/))
 1. Run the following commands:
 ```bash
@@ -24,7 +31,7 @@ sudo /usr/sbin/passenger-memory-stats # Should show no errors for the Nginx proc
 mkdir ~/ruby
 cd ~/ruby
 wget http://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz # This projects uses Ruby 2.5.3
-tar -xzf ruby-2.1.3.tar.gz
+tar -xzf ruby-2.5.3.tar.gz
 cd ruby-2.5.3
 ```
 3. Install ruby, run the following commands (from the same directory where the previous instruction was executed):
