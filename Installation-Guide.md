@@ -73,6 +73,7 @@ server {
 8. Visiting `localhost` on a web browser should show the Nginx welcome page
 
 # Setting up the database
+You will need `sudo apt-get install mysql-server libmysqlclient-dev` 
 1. In MySQL, if the database with the name `db` was not created, run: `create database db;`
 2. The migration files are included in the project (in _db/migrate/_). In the project's main directory, run `bin/rails db:migrate RAILS_ENV=development` to create the tables
 3. You can populate the tables in 2 ways:
