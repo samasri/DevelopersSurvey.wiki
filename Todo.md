@@ -1,4 +1,6 @@
 * Question at the end of the thread
+    * Add a dummy sentence for every thread that has a -1 for answerID
+    * Change highlighting code, so that if answerID is not found, ignore
 
 # Done
 * Created build guide
