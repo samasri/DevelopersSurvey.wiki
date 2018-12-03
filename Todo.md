@@ -1,4 +1,3 @@
-* Insert dummy thread randomly in the code
 * Question at the end of the thread
 * Add SQL query in doc
 * Add MAX_THREAD loc in doc
@@ -30,3 +29,4 @@
 * Make page to test sentence highlighting (/testSentenceHighlighting)
 * Add `rails c` command in installation doc
 * Do not allow load balancer to select dummy thead (id > 0)
+* Insert dummy thread randomly in the code
