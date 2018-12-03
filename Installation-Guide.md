@@ -83,22 +83,22 @@ You will need `sudo apt-get install mysql-server libmysqlclient-dev`
 # Populate the database with dummy data
 This section demonstrates how to populate the database, via Ruby commands, with dummy data to demonstrate the project's functionality. Run `rails c` in a terminal, from the project's main directory and execute the following:
 ```mysql
-Question.create(question_text: 'Is developing software part of your job?', qtype: 'bg', mandatory: true)
-Question.create(question_text: 'What is your job title?', qtype: 'bg', mandatory: false)
-Question.create(question_text: 'For how many years have you been developing software?', qtype: 'bg', mandatory: true)
-Question.create(question_text: 'What is your area of software development?', qtype: 'bg', mandatory: false)
-Question.create(question_text: 'Have you used StackOverflow to search for information before?', qtype: 'bg', mandatory: true)
-Question.create(question_text: "Have you contributed to StackOverflow before ? (questions, answers, comments, discussion etc.)", qtype: 'bg', mandatory: true)
+Question.create(question_text: 'Is developing software part of your job?', qtype: 'bg', mandatory: true, responseType: '')
+Question.create(question_text: 'What is your job title?', qtype: 'bg', mandatory: false, responseType: 'string')
+Question.create(question_text: 'For how many years have you been developing software?', qtype: 'bg', mandatory: true, responseType: 'string')
+Question.create(question_text: 'What is your area of software development?', qtype: 'bg', mandatory: false, responseType: 'string')
+Question.create(question_text: 'Have you used StackOverflow to search for information before?', qtype: 'bg', mandatory: true, responseType: 'text')
+Question.create(question_text: "Have you contributed to StackOverflow before ? (questions, answers, comments, discussion etc.)", qtype: 'bg', mandatory: true, responseType: 'text')
 
-Question.create(question_text: "Which of the following statements best describes this highlighted sentence? || The sentence is meaningful and provides important/useful information needed to correctly accomplish the task in question || The sentence is meaningful, but does not provide any important/useful information to correctly accomplish the task in question || The sentence does not make sense to me.", qtype: 'sg', mandatory: true)
-Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “When reading this thread, I would like to be able to quickly locate this sentence” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: false)
-Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “Highlighting this sentence helps me navigate to relevant solutions and disregard irrelevant solutions” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: true)
-Question.create(question_text: "(At the end of the thread) Was there anything particularly difficult in navigating this thread?", qtype: 'sg', mandatory: true)
+Question.create(question_text: "Which of the following statements best describes this highlighted sentence? || The sentence is meaningful and provides important/useful information needed to correctly accomplish the task in question || The sentence is meaningful, but does not provide any important/useful information to correctly accomplish the task in question || The sentence does not make sense to me.", qtype: 'sg', mandatory: true, responseType: 'mc')
+Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “When reading this thread, I would like to be able to quickly locate this sentence” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: false, responseType: 'mc')
+Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “Highlighting this sentence helps me navigate to relevant solutions and disregard irrelevant solutions” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: true, responseType: 'mc')
+Question.create(question_text: "(At the end of the thread) Was there anything particularly difficult in navigating this thread?", qtype: 'sg', mandatory: true, responseType: 'text')
 
-Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: true)
-Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were NOT useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: false)
-Question.create(question_text: "Assuming StackOverflow could highlight certain information for you in a given thread, what kind of information would you like to see?", qtype: 'eg', mandatory: true)
-Question.create(question_text: "Are there any other comments you would like to tell us?", qtype: 'eg', mandatory: true)
+Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: true, responseType: 'text')
+Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were NOT useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: false, responseType: 'text')
+Question.create(question_text: "Assuming StackOverflow could highlight certain information for you in a given thread, what kind of information would you like to see?", qtype: 'eg', mandatory: true, responseType: 'text')
+Question.create(question_text: "Are there any other comments you would like to tell us?", qtype: 'eg', mandatory: true, responseType: 'text')
 
 Sentence.create(id: '-1', thread_id: '43266128', answer_id: 'answer-43266266', sentence_text: 'Some typos in there.', technique: '-1')
 Sentence.create(id: '-2', thread_id: '43266128', answer_id: 'answer-43266265', sentence_text: "The problem is that you're calculating the element instead of the values", technique: '-1')
