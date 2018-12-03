@@ -1,7 +1,4 @@
-* Update db schema
 * Question at the end of the thread
-* Made feedback textboxes bigger
-
 
 # Done
 * Created build guide
@@ -30,3 +27,4 @@
 * Do not allow load balancer to select dummy thead (id > 0)
 * Insert dummy thread randomly in the code
 * Add `MAX_THREAD` loc in doc
+* Made feedback textboxes bigger
