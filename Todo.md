@@ -1,3 +1,4 @@
+* Update db schema
 * Question at the end of the thread
 * Made feedback textboxes bigger
 
