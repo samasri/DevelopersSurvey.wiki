@@ -1,8 +1,3 @@
-* Question at the end of the thread
-    * Add a dummy sentence for every thread that has a -1 for answerID
-    * Change highlighting code, so that if answerID is not found, ignore
-* Add `MAX_THREAD` loc in doc
-
 # Done
 * Created build guide
 * Duplicate score HTML in thread pages
@@ -24,9 +19,12 @@
     * Select the 3 sentences who has the highest number of responses that are less than 10. 
     * Make 10 a configurable number
 * Make page to test the load balancing feature
-------
 * Make page to test sentence highlighting (/testSentenceHighlighting)
 * Add `rails c` command in installation doc
 * Do not allow load balancer to select dummy thead (id > 0)
 * Insert dummy thread randomly in the code
 * Made feedback textboxes bigger
+* Question at the end of the thread
+    * Add a dummy sentence for every thread that has a -1 for answerID
+    * Change highlighting code, so that if answerID is not found, ignore
+* Add `MAX_THREAD` loc in doc
