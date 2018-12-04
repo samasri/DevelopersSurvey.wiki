@@ -93,7 +93,7 @@ Question.create(question_text: "Have you contributed to StackOverflow before ? (
 Question.create(question_text: "Which of the following statements best describes this highlighted sentence? || The sentence is meaningful and provides important/useful information needed to correctly accomplish the task in question || The sentence is meaningful, but does not provide any important/useful information to correctly accomplish the task in question || The sentence does not make sense to me.", qtype: 'sg', mandatory: true, responseType: 'mc')
 Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “When reading this thread, I would like to be able to quickly locate this sentence” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: false, responseType: 'mc')
 Question.create(question_text: "Given this highlighted sentence, indicate whether you agree with the following statement “Highlighting this sentence helps me navigate to relevant solutions and disregard irrelevant solutions” || Strongly agree || Agree || Neither agree or disagree || Disagree || Strongly disagree", qtype: 'sg', mandatory: true, responseType: 'mc')
-Question.create(question_text: "(At the end of the thread) Was there anything particularly difficult in navigating this thread?", qtype: 'lg', mandatory: true, responseType: 'text')
+Question.create(question_text: "Was there anything particularly difficult in navigating this thread?", qtype: 'lg', mandatory: true, responseType: 'text')
 
 Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: true, responseType: 'text')
 Question.create(question_text: "Thinking of the highlighted sentences you observed, and specifically the ones you thought were NOT useful/important, are there any specific properties of these sentences that affected your rating?", qtype: 'eg', mandatory: false, responseType: 'text')
@@ -125,7 +125,7 @@ Sentence.create(thread_id: '3784389', answer_id: 'answer-3784697', sentence_text
 Sentence.create(thread_id: '3784389', answer_id: 'answer-3784724', sentence_text: "An API change is essentially where code that would have compiled with the previous version won't work anymore.", technique: 't1')
 Sentence.create(thread_id: '3784389', answer_id: 'answer-3784429', sentence_text: 'this is my layman explanations:', technique: 't1')
 
-Sentence.create(thread_id: '24661302', answer_id: '-1', sentence_text: '-1', technique: 't1')
+Sentence.create(thread_id: '52530929', answer_id: '-1', sentence_text: '-1', technique: 't1')
 Sentence.create(thread_id: '52530929', answer_id: 'answer-52553509', sentence_text: 'The problem was in my code at this line', technique: 't1')
 Sentence.create(thread_id: '52530929', answer_id: 'answer-52531185', sentence_text: 'Select your project on the Top Left corner and then click on the "ENABLE API AND SERVICES"', technique: 't1')
 
