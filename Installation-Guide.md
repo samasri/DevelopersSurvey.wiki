@@ -110,7 +110,7 @@ Sentence.create(thread_id: '24661302', answer_id: 'answer-24661342', sentence_te
 Sentence.create(thread_id: '24661302', answer_id: 'answer-24661419', sentence_text: 'create and API which can handle Create, retrieve, update and delete', technique: 't1')
 Sentence.create(thread_id: '24661302', answer_id: 'answer-42704769', sentence_text: 'You need to request this URL', technique: 't1')
 
-Sentence.create(thread_id: '24661302', answer_id: '-1', sentence_text: '-1', technique: 't1')
+Sentence.create(thread_id: '724380', answer_id: '-1', sentence_text: '-1', technique: 't1')
 Sentence.create(thread_id: '724380', answer_id: 'answer-724440', sentence_text: 'often an application will incorporate classes', technique: 't1')
 Sentence.create(thread_id: '724380', answer_id: 'answer-724381', sentence_text: 'the bit you use when you want to make use of the framework', technique: 't1')
 Sentence.create(thread_id: '724380', answer_id: 'answer-724451', sentence_text: 'more than just libraries and their APIs', technique: 't1')
